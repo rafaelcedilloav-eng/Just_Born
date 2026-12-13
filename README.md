@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Just_Born" src="./banner.png" width="100%">
+</p>
+
 # Just Born 🌱
 
 *Compañero desde Cero — an AI companion that is born every session, and grows with you.*
